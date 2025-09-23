@@ -1,0 +1,8 @@
+---
+- name: My first simple playbook
+  hosts: localhost
+  connection: local
+  tasks:
+    - name: Print a message
+      ansible.builtin.debug:
+        msg: "Hello from Ansible!"
